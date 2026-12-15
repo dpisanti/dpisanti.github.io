@@ -10,7 +10,7 @@ description: "Curriculum vitae of Dario Pisanti."
 <div class="cv-entry">
 <div class="cv-head"><span>University of Luxembourg, Space Robotics Group (SnT)</span><span class="cv-when">Jun 2025 to present</span></div>
 <div class="cv-sub">Postdoctoral Researcher, Luxembourg City</div>
-<p>Learning-based vision for map-relative navigation of aerial and landing platforms under challenging illumination and over unknown terrain. Project Manager of <a href="/projects/lunarassembly/">LunarAssembly</a> (FNR, with TU Wien) and Project Coordinator of <a href="/projects/ai4space-xplore/">AI4SPACE-XPLORE</a> (ESA, with DLR).</p>
+<p>Learning-based vision for map-relative navigation of aerial and landing platforms under challenging illumination and over unknown terrain. Project Manager of <a href="/projects/lunarassembly/">LunarAssembly</a> (FNR, with TU Wien) and Work Package Manager in <a href="/projects/pharos/">PHAROS</a> (ESA), on vision-based navigation for precise and safe landing on Mars.</p>
 </div>
 
 <div class="cv-entry">
@@ -58,7 +58,7 @@ description: "Curriculum vitae of Dario Pisanti."
 ## Grants
 
 <div class="cv-entry">
-<div class="cv-head"><span>PHAROS: Precision Hazard Aware Map-Relative Navigation for Optical Landing Systems</span><span class="cv-when">2026 to present</span></div>
+<div class="cv-head"><span><a href="/projects/pharos/">PHAROS</a>: Precision Hazard Aware Map-Relative Navigation for Optical Landing Systems</span><span class="cv-when">2026 to present</span></div>
 <div class="cv-sub">Co-author and Work Package Manager</div>
 <p>ESA Invitation to Tender 1-13516, <em>Vision Based Navigation Techniques for Mars Landers</em>. Awarded; started in November 2026.</p>
 </div>

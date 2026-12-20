@@ -25,8 +25,8 @@ On Mars 2020, the Lander Vision System showed that terrain relative navigation, 
 
 ## Consortium
 
-- [Nautilus](https://www.linkedin.com/company/spacenautilus/) (prime contractor): flight dynamics and navigation, the navigation filter, and a high-fidelity closed-loop 6DOF simulation environment for verification.
-- [Machine Intelligence](https://www.linkedin.com/company/machine-intelligence-inc/): synthetic imaging based on its DLVS³ pipeline, for training and testing datasets.
+- [Nautilus](https://www.spacenautilus.com/) (prime contractor): flight dynamics and navigation, the navigation filter, and a high-fidelity closed-loop 6DOF simulation environment for verification.
+- [Machine Intelligence](https://mi.services/): synthetic imaging based on its DLVS³ pipeline, for training and testing datasets.
 - [SpaceR, SnT, University of Luxembourg](https://www.spacer.lu/): image processing for absolute and relative vision-based navigation.
 
 ## My contribution

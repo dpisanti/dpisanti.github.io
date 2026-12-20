@@ -70,3 +70,10 @@ html.dark .home-bg-fade {
 @media (max-width: 640px) { .side-figure { float: none; width: 70%; margin: 1rem auto; } }
 .cv-role { margin: 0.45rem 0 0 0; }
 .cv-role-head { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+
+/* Project page header: logo and subtitle */
+.project-header { display: flex; align-items: center; gap: 1.25rem; margin: -0.5rem 0 1.5rem; }
+.project-header img { width: 110px; height: 110px; margin: 0; flex: 0 0 auto; }
+.project-subtitle { margin: 0; font-size: 1.2rem; line-height: 1.45; font-weight: 500; color: rgba(var(--color-neutral-600), 1); }
+.dark .project-subtitle { color: rgba(var(--color-neutral-300), 1); }
+@media (max-width: 640px) { .project-header img { width: 80px; height: 80px; } .project-subtitle { font-size: 1.05rem; } }

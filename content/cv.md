@@ -10,7 +10,7 @@ description: "Curriculum vitae of Dario Pisanti."
 <div class="cv-entry">
 <div class="cv-head"><span>University of Luxembourg, Space Robotics Group (SnT)</span><span class="cv-when">Jun 2025 to present</span></div>
 <div class="cv-sub">Postdoctoral Researcher, Luxembourg City</div>
-<p>Learning-based vision for map-relative navigation of aerial and landing platforms under challenging illumination and over unknown terrain. Project Manager of <a href="/projects/lunarassembly/">LunarAssembly</a> (FNR, with TU Wien) and Project Coordinator of <a href="/projects/ai4space-xplore/">AI4SPACE-XPLORE</a> (ESA, with DLR).</p>
+<p>Learning-based vision for map-relative navigation of aerial and landing platforms under challenging illumination and over unknown terrain. Work Package Manager of <a href="/projects/pharos/">PHAROS</a> (ESA) and Project Manager of <a href="/projects/lunarassembly/">LunarAssembly</a> (FNR, with TU Wien).</p>
 </div>
 
 <div class="cv-entry">
